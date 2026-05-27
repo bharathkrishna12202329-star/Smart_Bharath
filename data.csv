@@ -1,0 +1,31 @@
+Product_ID,Product_Name,Category,Price,Stock_Quantity,Quantity_Sold,Sales_Amount,Stock_Remaining
+P101,Rice,Grocery,60,120,95,5700,25
+P102,Wheat Flour,Grocery,45,100,70,3150,30
+P103,Sugar,Grocery,50,90,40,2000,50
+P104,Salt,Grocery,20,150,60,1200,90
+P105,Cooking Oil,Grocery,180,80,65,11700,15
+P106,Tea Powder,Beverage,95,60,30,2850,30
+P107,Coffee Powder,Beverage,120,50,18,2160,32
+P108,Milk,Dairy,30,140,120,3600,20
+P109,Butter,Dairy,55,45,15,825,30
+P110,Cheese,Dairy,140,40,12,1680,28
+P111,Biscuits,Snacks,25,180,150,3750,30
+P112,Chips,Snacks,20,170,145,2900,25
+P113,Chocolates,Snacks,40,160,130,5200,30
+P114,Soft Drinks,Beverage,45,130,100,4500,30
+P115,Ice Cream,Frozen,80,50,22,1760,28
+P116,Soap,Personal Care,35,110,75,2625,35
+P117,Shampoo,Personal Care,120,70,28,3360,42
+P118,Toothpaste,Personal Care,90,65,35,3150,30
+P119,Detergent Powder,Cleaning,220,55,20,4400,35
+P120,Floor Cleaner,Cleaning,160,40,10,1600,30
+P121,Bread,Bakery,35,100,85,2975,15
+P122,Eggs,Dairy,75,120,90,6750,30
+P123,Jam,Grocery,110,35,8,880,27
+P124,Noodles,Grocery,30,140,110,3300,30
+P125,Corn Flakes,Breakfast,180,30,6,1080,24
+P126,Green Tea,Beverage,150,25,5,750,20
+P127,Paneer,Dairy,90,50,25,2250,25
+P128,Curd,Dairy,40,80,55,2200,25
+P129,Hand Wash,Personal Care,85,60,38,3230,22
+P130,Toilet Cleaner,Cleaning,145,45,17,2465,28
