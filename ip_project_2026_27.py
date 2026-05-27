@@ -46,7 +46,7 @@ try:
 
     # LOAD CSV FILE
     df = pd.read_csv(
-        r"C:\Users\sys\AppData\Local\Programs\Python\Python313\Scripts\data.csv",
+        "data.csv",
         encoding="utf-8-sig"
     )
 
